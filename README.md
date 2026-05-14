@@ -44,7 +44,7 @@ VoiceScript-AI/
 
 ```bash
 pip install -r requirements.txt
-
+```
 # 👩‍💻 Developer
 
 Developed by Afra Anees as part of an AI internship project.
