@@ -1,0 +1,7 @@
+=== VoiceScript AI ===
+
+Transcript:
+welcome to the voice script AI this application converts the audio into readable text generate the time steps count the words and automatically saved transcripts
+
+Total Words: 25
+Converted on: 15-05-2026 01:00 AM
